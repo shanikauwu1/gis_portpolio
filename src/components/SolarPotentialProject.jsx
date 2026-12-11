@@ -162,30 +162,6 @@ function SolarPotentialProject() {
             ArcGIS Maps SDK
           </div>
 
-          {/* Python */}
-          <div
-            className="
-              flex
-              items-center
-              gap-2
-              rounded-lg
-              border
-              border-gray-200
-              bg-gray-50
-              px-4
-              py-2.5
-              text-sm
-              font-medium
-              text-gray-700
-              dark:border-gray-700
-              dark:bg-gray-900
-              dark:text-gray-300
-            "
-          >
-            <FaPython className="text-lg text-(--secondary) dark:text-(--secondary-dark)" />
-            Python
-          </div>
-
           {/* ArcGIS Online */}
           <div
             className="
@@ -317,7 +293,7 @@ function SolarPotentialProject() {
 
           {/* Source Code */}
           <a
-            href="YOUR_GITHUB_URL"
+            href="https://github.com/shanikauwu1/gis_portpolio/blob/main/src/components/SolarMap.jsx"
             target="_blank"
             rel="noopener noreferrer"
             className="
@@ -350,7 +326,7 @@ function SolarPotentialProject() {
 
           {/* ArcGIS Web Map */}
           <a
-            href="YOUR_ARCGIS_WEBMAP_URL"
+            href="https://arcg.is/0e9mKP2"
             target="_blank"
             rel="noopener noreferrer"
             className="
