@@ -125,7 +125,7 @@ function SolarMap() {
         <arcgis-zoom slot="top-left"></arcgis-zoom>
 
         <arcgis-expand
-          slot="top-right"
+          slot="top-left"
           expand-icon="layers"
           expand-tooltip="Layers"
         >
@@ -136,7 +136,6 @@ function SolarMap() {
           slot="bottom-left"
           expand-icon="legend"
           expand-tooltip="Legend"
-          expanded
         >
           <arcgis-legend></arcgis-legend>
         </arcgis-expand>
