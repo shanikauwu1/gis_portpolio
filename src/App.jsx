@@ -6,6 +6,7 @@ import About from "./pages/About";
 import Portfolio from "./pages/Portfolio";
 import ProjectDetails from "./pages/ProjectDetails";
 import SolarProject from "./pages/SolarProject";
+import MapsGallery from "./pages/MapsGallery";
 function App() {
   return (
     <BrowserRouter>
@@ -30,6 +31,8 @@ function App() {
 
             {/* Solar feature Project Details Page */}
             <Route path="/solar-potential" element={<SolarProject />} />
+
+            <Route path="/maps" element={<MapsGallery />} />
           </Routes>
         </main>
 
